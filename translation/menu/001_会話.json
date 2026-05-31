@@ -277,7 +277,7 @@
     {
       "id": 1010400,
       "status": "done",
-      "cn": "回绝",
+      "cn": "我拒绝",
       "en": "No.",
       "jp": "断る",
       "cn_improved": null,
@@ -313,7 +313,7 @@
     {
       "id": 1010500,
       "status": "done",
-      "cn": "明白",
+      "cn": "明白了",
       "en": "Understood.",
       "jp": "わかった",
       "cn_improved": null,
