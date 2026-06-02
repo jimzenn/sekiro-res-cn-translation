@@ -772,7 +772,7 @@
     {
       "id": 316,
       "status": "from_improved",
-      "cn": "在空中长按で<?kgiconKc@20?>\n便可在落下过程中更易于攀附到崖边",
+      "cn": "在空中长按<?kgiconKc@20?>\n便可在落下过程中更易于攀附到崖边",
       "en": "Holding <?kgiconKc@20?> while falling or jumping can make\nit easier to successfully grab a ledge.",
       "jp": "空中で<?kgiconKc@20?>長押しすると\n落下中でもへりにぶら下がりやすくなる",
       "cn_improved": "在空中长按で<?kgiconKc@20?>\n便可在落下过程中更易于攀附到崖边",
