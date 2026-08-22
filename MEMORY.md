@@ -77,9 +77,30 @@ Resurrection 的 `jp` 里夹了相当多开发者占位串（不是真对白）�
 
 首轮 47 条统一包「**【未实装】xxx**」壳（commit `f5fe8ec`）。**游戏里看到这种文字不是翻译 bug，是 mod 缺内容**。若 mod 后续版本补了对白，重跑 `build_translation.py` 会把它们回炉成新 `needs_translation`。
 
-## EN 与 JP 不一致：偏 JP
+## ⭐ JP 实为高质量底本（修订原判断）
 
-Resurrection 的 EN 是社区翻译，偶尔会偏离 JP，最离谱的是 mod 作者用 `修練やＭＯＤの評価にうってつけ` 这种打破第四面墙的 dev voice（首轮误字面译成"于修习与ＭＯＤ评价"，commit `f5fe8ec` 改成"正合修习与试玩之用"）。**翻译时优先 JP，EN 仅作参考**。
+**先前 CLAUDE.md 写"Resurrection 多为英文先写、EN 为源"——这条已废**。事实如下：
+
+**作者**：mod 的日文版由 **TotallyNotShinobi**（又名 **Mikiri** / **Mikiriy**）操刀。此人最初以社区身份出独立 mod「JP Translation Patch for Sekiro Resurrection」（[Nexus 865](https://www.nexusmods.com/sekiro/mods/865)，今已 obsolete 隐藏），后被主作者 Ionian 挖入核心组，升级为 co-developer，JP 翻译随即并入主 mod。ID 中 "Mikiri" 致敬 Sekiro 的 **見切り** 系统，可见对游戏本体术语与系统理解极深。
+
+**质量证据**（采样 mod 原创区段）：
+- **道具说明** 完美复刻宫崎风："出処の知れぬ、真っ赤な短刀 … 刻まれた銘は「御贄」/ それがこの短刀の真の名"（id 2301）——From 的"双换行+体言止め+末段揭谜"节奏完全对版。
+- **古风助动词与文语**：「持たねば」「扱えぬ」「せねばならぬ」「なかろうて」「あるまい」「しからば」「気を緩めるでないぞ」（玄斎线 1010xxx）——非母语写作者极难做到不混乱。
+- **叙事笔法**：「それは勇猛さの顕れなのか、それともただの捨鉢か / この炸裂の威力の前では、些細なことだ」（寄鷹焙烙玉, id 3045）——From 招牌"提问—留白—反讽"。
+- **雅词选用**：「業を祓う」「竜泉詣で」「長きに渡る」「千人力」「爪の錆」——惯用语用对。
+- **道具命名延承 vanilla 格式**：`血汐流し` / `寄鷹の焙烙玉` / `経験寄せのミブ風船` / `戦いの追憶・◯◯` / `義父の加護` 等都踩在原版命名体系上。
+
+**EN 反而是弱项**（同一批条目的 EN 暴露非母语/外包味）：
+- 语法/词义错：「くそ… 賊共めが…」→ "Damn, bandit scams."（scams 误用、复数错）
+- 现代敬称错位：「玄斎様」→ "Mr. Gensai"（跳戏）
+- 与 JP 不一致：「お主、平田の忍びだな」→ "You must be on our side."；「我ら平田衆」→ "In our Hirata pride,"
+- 口语化失态：「奴らの親玉が残っておる」→ "There's still the big guy over there."
+- 自己加戏 / 打破第四面墙：御贄短刀 EN 多出 "Eerily similar to the Red Mortal Blade…"；寄鹰焙烙玉 EN 多出 "Death however, may not deter an immortal..."；首轮还遇过 mod 作者用 `修練やＭＯＤの評価にうってつけ` 这种 dev voice 在 EN 里裸露（commit `f5fe8ec` 修复）。
+
+**结论 / 操作规则**：
+1. **mod 原创条目（cn_improved == null 且 jp 非空）一律以 JP 为底**。EN 仅在 JP 模糊时参考其意图。
+2. **JP 为空的极少数条目（约 15 条）才能拿 EN 当源**。
+3. **EN 与 JP 冲突 → 永远偏 JP**。已编入 CLAUDE.md "来源取舍"。
 
 ## 仓库历史
 
